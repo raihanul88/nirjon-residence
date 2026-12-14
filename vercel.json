@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/img/hero.webp", "destination": "https://ayugjyewug5vvztn.public.blob.vercel-storage.com/nirjon/hero2.webp" },
+    { "source": "/frames/:f", "destination": "https://ayugjyewug5vvztn.public.blob.vercel-storage.com/nirjon/frames/:f" }
+  ]
+}
